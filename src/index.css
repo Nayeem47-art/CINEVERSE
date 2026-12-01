@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cineverse-surface: #18181b;
+  --color-cineverse-border: rgba(255, 255, 255, 0.1);
+}
